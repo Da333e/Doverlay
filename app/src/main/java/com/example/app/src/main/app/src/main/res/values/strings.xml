@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Table Overlay</string>
+    <string name="btn_start">Start Overlay</string>
+    <string name="btn_stop">Stop Overlay</string>
+    <string name="btn_overlay_perm">Overlay Permission</string>
+    <string name="notif_channel_name">Screen Overlay</string>
+    <string name="notif_title">Table Overlay Active</string>
+    <string name="notif_text">Running screen capture and HUD overlay</string>
+</resources>
