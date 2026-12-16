@@ -1,0 +1,36 @@
+package com.example.overlay
+
+data class NormalizedPoint(val x: Float, val y: Float)
+
+data class NormalizedRect(
+  val left: Float,
+  val top: Float,
+  val right: Float,
+  val bottom: Float,
+)
+
+object OverlayConfig {
+  const val NORMALIZED_SPACE = 1000f
+
+  val TABLE_RECT = NormalizedRect(
+    left = 185f,
+    top = 285f,
+    right = 815f,
+    bottom = 795f,
+  )
+
+  val POCKET_POINTS: List<NormalizedPoint> = listOf(
+    NormalizedPoint(185f, 285f),
+    NormalizedPoint(815f, 285f),
+    NormalizedPoint(185f, 540f),
+    NormalizedPoint(815f, 540f),
+    NormalizedPoint(185f, 795f),
+    NormalizedPoint(815f, 795f),
+  )
+
+  fun mapX(normalizedX: Float, surfaceWidth: Float): Float =
+    (normalizedX / NORMALIZED_SPACE) * surfaceWidth
+
+  fun mapY(normalizedY: Float, surfaceHeight: Float): Float =
+    (normalizedY / NORMALIZED_SPACE) * surfaceHeight
+}
